@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools >= 61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fclink"
+version = "0.1.0"
+dependencies = [
+    "click>=8.0.0",
+    "teletype>=1.3.0",
+]
+requires-python = ">=3.8"
+authors = [
+  {name = "Mikhail K", email = "mr.mkc19@hotmail.com"},
+]
+maintainers = [
+  {name = "Mikhail K", email = "mr.mkc19@hotmail.com"}
+]
+description = "A CLI utility to qiucker find and replace original media in Final Cut Pro (FCPX) by a reflink to storage."
+readme = "README.md"
+license = {file = "LICENSE"}
+keywords = ["cli"]
+classifiers = [
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Operating System :: MacOS",
+  "Development Status :: 4 - Beta"
+]
+
+[project.optional-dependencies]
+cli = [
+    "click",
+]
+test = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/dev-mkc19/fclink.git"
+Documentation = "https://github.com/dev-mkc19/fclink.git"
+Repository = "https://github.com/dev-mkc19/fclink.git"
+"Bug Tracker" = "https://github.com/dev-mkc19/fclink/issues"
+
+[project.scripts]
+fclink = "fclink.__main__:cli"
